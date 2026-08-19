@@ -1,9 +1,8 @@
-# 🚀 ProjectForge AI — Complete Architecture & Execution Blueprint
+# 🚀 ProjectForge AI
 
 [![Repository](https://img.shields.io/badge/GitHub-ProjectForge--AI-blue?logo=github)](https://github.com/SparshRoy02/ProjectForge-AI.git)
 [![Stack](https://img.shields.io/badge/Stack-MERN%20+%20Ollama-emerald)]()
 [![Model](https://img.shields.io/badge/LLM-llama3.2:3b-purple)]()
-[![License](https://img.shields.io/badge/License-MIT-green.svg)]()
 
 > **Enterprise-Ready, Full-Stack AI Software Generation Platform Powered by Local LLMs (`llama3.2:3b`) & the MERN Stack.**
 
@@ -315,8 +314,3 @@ git push origin main
 3. **Developer Velocity Acceleration**: Compresses the initial software design phase—from system architecture and database design to API scaffolding and interactive flowcharts—from days down to seconds.
 
 ProjectForge AI serves as a powerful, extensible, and production-grade template for building privacy-focused, AI-native applications.
-
----
-
-### 👨‍💻 Author & Contributions
-Developed with ❤️ by [Sparsh Roy](https://github.com/SparshRoy02). Contributions, issues, and feature requests are welcome!
